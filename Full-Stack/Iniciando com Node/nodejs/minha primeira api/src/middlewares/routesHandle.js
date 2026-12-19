@@ -1,5 +1,9 @@
 import { routes } from "../routes.js";
 import { extractQueryParams } from "../utils/extract-query-params.js";
+import { Database } from "../database.js";
+
+const database = new Database()
+
 
 export function routeHandler(request,response){
 
@@ -13,8 +17,8 @@ export function routeHandler(request,response){
         const {query,...params} = routeParams.groups
         
         request.params = params
-        request.params = query ? extractQueryParams(query) : {}
-        return route.controller(request,response)
+        request.query = query ? extractQueryParams(query) : {}
+        return route.controller({request,response,database})
     }
 
     return response.writeHead(404).end("Rota não encontrada!")
