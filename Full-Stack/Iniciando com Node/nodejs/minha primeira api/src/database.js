@@ -26,6 +26,11 @@ export class Database{
         this.#persist()
     }
 
+    delete(table,id){
+        const realTable = this.#database[table]
+        this.#database[table] = realTable.filter(row => row.id!==id)
+    }
+
     select(table){
         return this.#database[table] ?? []
     }
