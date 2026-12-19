@@ -2,7 +2,7 @@
   "name": "suporte_tickets",
   "version": "1.0.0",
   "description": "API gerenciamento de tickets de suporte ",
-  "main": "src/server.js",
+  "main": "./src/server.js",
   "type": "module",
   "scripts": {
     "dev": "node --watch src/server.js"
