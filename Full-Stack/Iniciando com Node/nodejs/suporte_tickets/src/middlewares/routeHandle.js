@@ -12,7 +12,7 @@ export function routeHandle(request,response){
 
     if(route){
         const routeParams = request.url.match(route.path)
-
+        
         const {query} = routeParams.groups
 
         request.query = query ? extractQueryParams(query) : {}
