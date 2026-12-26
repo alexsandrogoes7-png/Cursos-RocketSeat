@@ -1,14 +1,13 @@
 {
     "tickets": [
         {
-            "id": "83674b5e-a2e2-464b-9a1c-653afb6ad95c",
-            "equipment": "Computador",
-            "description": "Computador não liga",
+            "id": "ebaf712b-6bca-48cf-9272-2786147f2f09",
+            "equipment": "Placa Mãe",
+            "description": "Queimada não está ligando",
             "user_name": "Alexsandro",
-            "status": "closed",
-            "create_at": "2026-12-22T07:11:49.743Z",
-            "updated_at": "2026-12-22T07:11:49.743Z",
-            "solution": "Equipameto trocado"
+            "status": "open",
+            "create_at": "2026-12-26T12:15:31.858Z",
+            "updated_at": "2026-12-26T12:15:31.858Z"
         }
     ]
 }
