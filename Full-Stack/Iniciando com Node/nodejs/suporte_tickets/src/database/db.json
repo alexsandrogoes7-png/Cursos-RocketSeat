@@ -1,1 +1,14 @@
-{"tickets":[{"id":"0a831598-0a67-4486-836d-9d05c081c0e9","equipment":"Computador","description":"Computador não liga","user_name":"Alexsandro","status":"closed","create_at":"2026-12-22T07:11:37.555Z","updated_at":"2026-12-22T07:11:37.555Z"},{"id":"83674b5e-a2e2-464b-9a1c-653afb6ad95c","equipment":"Computador","description":"Computador não liga","user_name":"Alexsandro","status":"open","create_at":"2026-12-22T07:11:49.743Z","updated_at":"2026-12-22T07:11:49.743Z"},{"id":"de815aef-c962-49a5-93b8-62e156c76edd","equipment":"Teclado","description":"A tecla de espaço não funciona.","user_name":"Alexsandro","status":"open","create_at":"2026-12-22T07:26:38.591Z","updated_at":"2026-12-22T07:26:38.591Z"},{"id":"7c393024-1de0-4aeb-9e5c-053d9f8ee5be","equipment":"Teclado","description":"A tecla de espaço não funciona.","user_name":"Alexsandro","status":"closed","create_at":"2026-12-22T07:27:42.838Z","updated_at":"2026-12-22T07:27:42.838Z","update_at":"2026-12-24T06:29:53.530Z"},{"id":"c46cfa27-c340-4b2a-aef6-d76a0c640916","equipment":"Teclado","description":"A tecla de espaço não funciona.","user_name":"Alexsandro","status":"closed","create_at":"2026-12-22T07:41:54.293Z","updated_at":"2026-12-22T07:41:54.293Z"},{"id":"b2b4c46b-a888-45d9-9dab-daab5ec0acf3","equipment":"Monitor","description":"Monitor desliga derrepente","user_name":"Alexsandro","status":"closed","create_at":"2026-12-24T08:12:02.316Z","updated_at":"2026-12-24T08:12:02.316Z"}]}
+{
+    "tickets": [
+        {
+            "id": "83674b5e-a2e2-464b-9a1c-653afb6ad95c",
+            "equipment": "Computador",
+            "description": "Computador não liga",
+            "user_name": "Alexsandro",
+            "status": "closed",
+            "create_at": "2026-12-22T07:11:49.743Z",
+            "updated_at": "2026-12-22T07:11:49.743Z",
+            "solution": "Equipameto trocado"
+        }
+    ]
+}
